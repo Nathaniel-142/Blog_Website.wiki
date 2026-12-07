@@ -1,7 +1,7 @@
 # Colour Scheme
 
 Dark blue and Dark grey
-## Example Hex Codes
+#### Example Hex Codes
 #1C2530
 #4A606D
 #A7C6D9
