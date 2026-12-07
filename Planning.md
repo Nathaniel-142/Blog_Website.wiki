@@ -7,9 +7,14 @@ Dark blue and Dark grey
 #A7C6D9
 
 # Pages Needed
-1. Home page
-2. Contact page
-3. Blog page
+1. Home 
+2. Contact 
+3. Blog 
+4. Login
+5. About
+6. Create posts
+7. Edit posts
+8. Delete posts
 
 # Intended Audience
 Employers within the IT industry
