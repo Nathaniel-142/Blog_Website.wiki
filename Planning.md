@@ -1,14 +1,15 @@
 # Colour Scheme
 
 Dark blue and Dark grey
+## Examples
 #1C2530
 #4A606D
 #A7C6D9
 
 # Pages Needed
-Home page
-Contact page
-Blog page
+1. Home page
+2. Contact page
+3. Blog page
 
 # Intended Audience
 Employers within the IT industry
