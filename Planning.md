@@ -5,6 +5,7 @@ Dark blue and Dark grey
 #1C2530
 #4A606D
 #A7C6D9
+#F0F4F8
 
 # Pages Needed
 1. Home 
